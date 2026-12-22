@@ -1,24 +1,43 @@
-# Decision: commit, change or stop
+# Day 7 – Recommendation to the COO
 
-Write this for the COO. She has five minutes. Start with the answer.
+## 1. Recommendation: CHANGE
 
-1. **My recommendation (one word: commit, change or stop), and the reason in one sentence:**
+Change the prototype before committing to a real implementation. The handler simulation showed that the workflow has potential, but financial verification must be reliable before handlers can trust it.
 
-2. **What the handler showed us:** two things that worked, and the one that must change first.
+## 2. What the handler showed
 
-3. **Three checks before we spend money** (answer each in one line, or write who you would ask)
-   - Is faster claims handling one of the company's top 5 priorities?
-   - Can the COO approve what we need, such as the new supervisor rule, or is it someone else's decision?
-   - Are we fixing the real bottleneck, the part that slows everything down? (Day 6: how much of the time is work, and how much is waiting?)
+**What worked:**
+- The claims list helped identify C-1204 as the first ready claim to inspect.
+- The workflow made missing documents and supervisor review requirements visible.
 
-4. **The outcome statement.** Fill in: *Reduce* ____ *from* ____ *to* ____ *for* ____ *by* ____ *, without* ____.
+**What must change first:**
+- Financial verification must compare the actual supporting bill against the claimed amount. C-1204 exposed a Rs 14,650 discrepancy that the AI initially missed.
 
-   Help with the numbers, from your Day 6 log, for claims without missing documents:
-   - Today: 193 minutes.
-   - No retyping: 17 minutes less.
-   - No supervisor on claims of Rs 1 lakh or less: about 41 minutes less on average (about 49 minutes on 131 of the 156 claims).
-   - 193 - 17 - 41 = about **135 minutes**. A careful promise leaves a little room.
+## 3. Three checks before spending money
 
-5. **What the first real version must do:** three rules from your feedback log (one if you are short of time).
+1. **Company priority:** Confirm with the COO whether faster claims handling is among the company's top five priorities.
+2. **Supervisor authority:** Confirm whether the COO can approve the proposed supervisor approval rule for claims above Rs 1 lakh.
+3. **Real bottleneck:** Review Day 6 findings to confirm whether work time or waiting time is the bigger problem. The proposed improvement primarily reduces handling work time.
 
-6. **What is not built yet:** what the prototype only pretends to do.
+## 4. Outcome statement
+
+Reduce the time to handle a claim with complete documents from 193 minutes to 140 minutes for Meridian's health, motor and travel claims by 31 March 2027, without allowing claims above Rs 1 lakh to bypass supervisor approval.
+
+## 5. First real version must do
+
+1. Display the claimed amount and actual bill amount side by side and flag discrepancies.
+2. Block approval when mandatory documents are missing.
+3. Require supervisor approval for claims above Rs 1 lakh.
+
+## 6. Not built yet
+
+The current application is only a prototype.
+
+- No real AI verification or document reconciliation.
+- No login or user authentication.
+- No database or persistent storage.
+- No connection to real insurance claims.
+- No actual payment or Finance integration.
+- All claims and customer information are made up.
+
+The prototype demonstrates a possible workflow, not a production-ready claims system.
